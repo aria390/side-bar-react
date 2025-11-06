@@ -7,3 +7,41 @@ body {
 #root {
   height: 100%;
 }
+
+.animate1 {
+  animation: myAnim 1s ease 1s infinite alternate-reverse forwards;
+}
+@keyframes myAnim {
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.1);
+  }
+
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate2:hover {
+  animation: youAnim 1s ease 1ms 2 alternate-reverse forwards;
+}
+
+@keyframes youAnim {
+  0% {
+    transform: rotate(0);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+@layer components {
+  .li_El {
+    font-size: 25px;
+    color: #617d98;
+    padding: 14px 30px;
+  }
+}
